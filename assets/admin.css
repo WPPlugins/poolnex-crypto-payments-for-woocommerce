@@ -1,0 +1,217 @@
+/* The plugin's settings page: setup guide and status. WordPress admin colours. */
+.poolnex-admin {
+	max-width: 900px;
+	margin: 12px 0 24px;
+}
+
+.poolnex-admin__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 16px;
+	margin-bottom: 4px;
+}
+
+.poolnex-admin__head h2 {
+	margin: 0;
+}
+
+.poolnex-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin: 16px 0;
+}
+
+.poolnex-card h3 {
+	margin: 0 0 4px;
+	font-size: 16px;
+}
+
+.poolnex-card__lead {
+	margin: 0 0 18px;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.poolnex-steps {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	counter-reset: poolnex-step;
+}
+
+.poolnex-steps > li {
+	position: relative;
+	margin: 0;
+	padding-block: 0 18px;
+	padding-inline: 44px 0;
+}
+
+.poolnex-steps > li:last-child {
+	padding-block-end: 0;
+}
+
+.poolnex-steps > li::before {
+	counter-increment: poolnex-step;
+	content: counter(poolnex-step);
+	position: absolute;
+	inset-block-start: 0;
+	inset-inline-start: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: #f0f0f1;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.poolnex-steps > li.is-done::before {
+	content: "\2713";
+	background: #00a32a;
+	color: #fff;
+}
+
+.poolnex-steps > li.is-next::before {
+	background: #2271b1;
+	color: #fff;
+}
+
+.poolnex-steps strong {
+	display: block;
+	margin: 3px 0 2px;
+	font-size: 14px;
+}
+
+.poolnex-steps p {
+	margin: 0 0 8px;
+	color: #50575e;
+}
+
+.poolnex-steps .button {
+	margin-inline-end: 6px;
+}
+
+.poolnex-checks {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.poolnex-checks > li {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0;
+	padding: 10px 0;
+	border-top: 1px solid #f0f0f1;
+}
+
+.poolnex-checks > li:first-child {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.poolnex-checks .dashicons {
+	flex: none;
+	margin-top: 1px;
+}
+
+.poolnex-checks .is-ok .dashicons {
+	color: #00a32a;
+}
+
+.poolnex-checks .is-bad .dashicons {
+	color: #d63638;
+}
+
+.poolnex-checks .is-info .dashicons {
+	color: #2271b1;
+}
+
+.poolnex-checks small {
+	display: block;
+	margin-top: 2px;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.poolnex-checks code {
+	word-break: break-all;
+}
+
+.poolnex-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 16px;
+	margin: 0;
+}
+
+.poolnex-grid h4 {
+	margin: 0 0 4px;
+	font-size: 13px;
+}
+
+.poolnex-grid p {
+	margin: 0;
+	color: #50575e;
+}
+
+.poolnex-coins {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.poolnex-coins img {
+	display: block;
+	width: 22px;
+	height: 22px;
+}
+
+.poolnex-preview {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px;
+}
+
+.poolnex-preview figure {
+	margin: 0;
+}
+
+.poolnex-preview a {
+	display: block;
+	overflow: hidden;
+	aspect-ratio: 4 / 3;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.poolnex-preview a:focus {
+	box-shadow: 0 0 0 2px #2271b1;
+	outline: 0;
+}
+
+.poolnex-preview img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: top center;
+}
+
+.poolnex-preview figcaption {
+	margin-top: 8px;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.poolnex-preview figcaption strong {
+	display: block;
+	color: #1d2327;
+}
